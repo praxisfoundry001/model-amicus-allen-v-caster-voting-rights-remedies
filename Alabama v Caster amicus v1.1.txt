@@ -1,0 +1,143 @@
+﻿MODEL BRIEF OF AMICUS CURIAE PRAXIS FOUNDRY
+IN OPPOSITION TO EMERGENCY APPLICATION FOR STAY
+
+
+Wes Allen, Alabama Secretary of State, et al. v. Marcus Caster, et al.
+No. 25A1229
+Supreme Court of the United States
+
+
+Voting-Rights Remedies, Representational Continuity, and the Voter Already Inside the Remedial Process
+Model Status Note
+This is a model brief. It has not been filed in any court. It is not legal advice. It is a public constitutional-structure artifact drafted in the form of an amicus brief. A professional lawyer would need to adapt, verify, format, cite-check, and file any actual brief.
+The brief is written as if submitted in opposition to Alabama’s emergency application for a stay in Allen v. Caster, No. 25A1229. As of this model brief’s drafting, the application was submitted to Justice Thomas on May 8, 2026, and a response was requested by 5 p.m. EDT on May 11, 2026.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Interest of Amicus Curiae
+Amicus Curiae Praxis Foundry submits this model brief to offer a constitutional-structure and voter-continuity perspective on the emergency application before the Court.
+This application should be denied because it asks the Court to use emergency relief to unsettle an existing voting-rights remedial posture without adequately accounting for the voters whose equal electoral opportunity that posture protects. Alabama seeks a stay that would allow it to use its 2023 congressional plan while appeal proceeds.
+Alabama presents this case as a map case after Louisiana v. Callais. On that framing, the relevant object is a race-conscious remedial map that the State says can no longer stand. But that is not the whole legal object before the Court.
+The existing remedial posture did not arise in the abstract. It arose from litigation over whether Black voters in Alabama had equal electoral opportunity under federal voting-rights law. Those voters are not merely demographic inputs into a districting formula. Nor are they merely evidence of race-conscious line drawing. They are constitutional persons whose claimed injury was received by federal courts and carried into remedial process.
+That sequence matters in an emergency application.
+A State may argue that a remedial order has become legally vulnerable after an intervening decision. It may seek review. It may ask lower courts to reconsider. It may invoke this Court’s new precedent. But emergency relief should not be granted on a frame that treats an existing voting-rights remedy as mere racial sorting while losing sight of the voters whose injury the remedy was designed to address.
+Nor should Callais be treated as self-executing emergency authority for dissolving voting-rights remedies in other States on different records. The Callais emergency order expedited transmission of judgment so a district court could oversee an orderly process in Louisiana. It did not decide the remedial posture of Alabama’s cases. It did not convert every existing Section 2 remedy into an emergency problem. And it did not license States to use emergency procedure as a shortcut around lower-court application, record-specific adjudication, and voter-facing remedial continuity.
+This Court’s task is not to accept Alabama’s emergency framing as the whole legal object. The Court should evaluate the application from the posture that actually exists: voters are already inside a remedial process, an operative remedial structure is already in place, and the State now seeks extraordinary relief to displace that structure immediately before election administration proceeds.
+Amicus does not deny that States possess substantial authority to draw congressional districts, pursue traditional districting principles, and avoid unconstitutional racial predominance. Nor does amicus ask the Court to disregard Callais. The point is narrower. Callais should not be treated, on the emergency docket, as an automatic release from existing voting-rights remedies without careful attention to the protected voters, remedial record, and institutional reliance already in place.
+The voter is already inside the remedial process. Alabama’s application asks the Court to proceed as though that were not so. The application should be denied.
+Summary of Argument
+Alabama has not made the showing required for extraordinary emergency relief from an existing voting-rights remedy.
+The State asks this Court to stay existing injunctions so that it may use its 2023 congressional plan in the 2026 election cycle. It argues that Louisiana v. Callais changed the governing legal landscape and that the current remedial posture now rests on an impermissible understanding of Section 2 and equal protection.
+That argument may be presented through ordinary channels of review. It does not justify emergency displacement of an existing remedial structure on the eve of election administration.
+The emergency posture matters. This Court is not being asked merely to decide whether Callais may eventually affect Alabama’s redistricting litigation. It is being asked to grant immediate relief that would alter the operative remedial posture before the lower courts and affected voters have had the ordinary opportunity to absorb, apply, and test the State’s new theory.
+That is not what emergency relief is for.
+Emergency stays preserve lawful order where the applicant has made the required showing of urgent and irreparable need. They should not be used to convert an intervening merits decision in another State’s case into immediate disruption of an existing remedial process in this one.
+Nor does Callais supply that missing emergency showing. The merits decision may matter. The State may invoke it. Lower courts may have to apply it on this record. But the Callais emergency order did not make the decision self-executing across every existing voting-rights remedy. It shortened the ordinary transmission period for judgment in that case so remedial proceedings could move in an orderly way. Alabama asks this Court to give Callais a much larger emergency effect.
+The Court should decline that invitation.
+The State’s application depends on a remedial object substitution. It asks the Court to see only a race-conscious remedial map. But the existing remedial structure also carries a voter-facing legal reality: Black voters’ equal electoral opportunity was brought before federal courts, adjudicated under federal voting-rights law, and carried into remedial process.
+That voter-facing reality cannot be erased by emergency label.
+If Alabama believes the remedial posture must change after Callais, it can press that argument in the lower courts and through ordinary review. This brief does not ask the Court to ignore Callais, freeze remedial law permanently, or deny States the ability to seek lawful review. But it should not receive emergency relief that treats the remedy-bearing voter as a disappearing legal fact.
+The equities and public interest also counsel denial. Alabama has an interest in lawful districts. But voters have an interest in remedial continuity, fair notice, and stable administration of a voting-rights remedy already in place. The public has an interest in election rules that are not altered through emergency procedure without a clear showing that immediate intervention is required.
+This Court should deny the application.
+The voter is already inside the remedial process.
+Emergency relief should not pretend otherwise.
+Argument
+I. Emergency relief should begin from the remedial posture that actually exists.
+Alabama’s application asks this Court to proceed as though the case now begins and ends with Callais.
+It does not.
+The operative posture includes an existing voting-rights remedial structure. That structure did not appear by happenstance. It followed litigation over whether Alabama’s congressional districts unlawfully impaired Black voters’ equal electoral opportunity. The remedy now in place therefore carries more than a map. It carries a judicially recognized remedial response to voters who came before federal courts seeking protection under federal voting-rights law.
+That posture matters because emergency relief is not ordinary merits review. A stay does not merely express a prediction about where the law may ultimately land. It changes what legal order governs now. It shifts the operative baseline while voters, candidates, officials, and courts are already acting inside an existing remedial frame.
+That is why the Court should not accept Alabama’s narrowed framing. Alabama asks the Court to see the existing remedial map primarily as unconstitutional race-conscious districting after Callais. But that description omits the remedial sequence that brought the map into operation. The remedy exists because voters’ claims were received, adjudicated, and carried into a remedial process.
+Those voters do not disappear because the State now assigns a different label to the remedy.
+The question at this stage is not whether Alabama may ever obtain relief after Callais. The question is whether Alabama has made the extraordinary showing required to disrupt an existing remedial posture immediately, before the lower courts have applied Callais to Alabama’s actual record and before ordinary review can test the State’s claim.
+It has not.
+The emergency docket should not be used to collapse record-specific remedial adjudication into a single statewide command: Callais happened, therefore the existing remedy must yield now. That is too fast. It treats the intervening decision as if it automatically dissolves the remedial relation already holding voters, courts, and election administration in place.
+A remedial process that already received a voting-rights injury cannot be erased by redescribing the remedy as the injury.
+II. Callais does not supply self-executing emergency authority to dissolve existing voting-rights remedies in other States on different records.
+Alabama’s application depends on more than the merits reasoning of Callais. It depends on treating Callais as immediately transportable emergency authority.
+That is a different claim.
+If Callais changes the governing legal standard, Alabama may invoke it through the ordinary channels available in its own cases. The lower courts may apply it to the record. Parties may brief what it does and does not alter. This Court may review those judgments through ordinary appellate procedure.
+But Callais does not decide Alabama’s remedial posture by force of announcement alone.
+The difference matters. A Supreme Court decision can change the law without automatically deciding every pending remedial question in every related case. That is especially true where a State seeks emergency relief that would alter election administration and unsettle a remedy already protecting voters’ recognized claims.
+The Callais emergency order itself confirms the point. It expedited the issuance of judgment so the district court in Louisiana could oversee an orderly process. It did not purport to decide how other courts should unwind, preserve, modify, or apply existing remedies on different records. It did not say that States may treat existing voting-rights remedies as void upon request. It did not make Callais a universal remedial eraser.
+Alabama asks this Court to give Callais that effect anyway.
+The Court should not do so on the emergency docket. Emergency relief requires an applicant-specific showing of likelihood, irreparable harm, equitable balance, and public interest. It cannot rest on the assumption that a new decision in another case makes immediate disruption lawful everywhere else.
+That is particularly true where the requested relief would make remedy-bearing voters disappear from the analysis. The existing Alabama remedial posture carries a voter-facing legal reality. The Court should not dissolve that posture before ordinary adjudication determines what Callais actually requires here.
+The lawful course is preservation. If Callais requires adjustment, that adjustment should occur through record-specific application and orderly review, not emergency displacement that treats voters already inside the remedial process as though they were never there.
+III. Alabama cannot transform the remedy into the injury by erasing the remedy-bearing voter.
+Alabama’s application asks the Court to treat the existing remedial posture as though its central constitutional defect is the presence of race-conscious remedial line drawing.
+But that framing is incomplete.
+A voting-rights remedy cannot be evaluated as though it came from nowhere. The remedy exists because voters brought a claim, courts evaluated that claim, and a remedial structure was put in place to address a legally recognized injury to equal electoral opportunity. The map is therefore not the whole object. It is the remedial form of a voter-facing legal judgment.
+That distinction matters.
+If the Court sees only the race-conscious remedial map, then the protected voter is quietly converted into the constitutional problem. The remedy-bearing voter becomes evidence of impermissible racial sorting. The injury that gave rise to the remedy disappears behind the State’s objection to the remedial form.
+That is not a sound emergency posture.
+The Court need not decide here that every feature of the existing remedial structure will survive later review after Callais. The Court need only refuse the State’s request to treat the remedy as if it were legally weightless before that review occurs. A remedial map may be challenged. A remedial order may be reconsidered. But an emergency application should not be granted by skipping the voter-facing reason the remedy exists.
+The protected voter is not a byproduct of the map. The map is the remedial response to the voter’s adjudicated equal-opportunity claim.
+That order should not be reversed on the emergency docket.
+Alabama may argue that Callais requires courts to police the line between lawful recognition of vote dilution and unconstitutional racial predominance more strictly. That argument can be heard. But it does not follow that an existing remedy must immediately yield before lower courts apply the new decision to Alabama’s record.
+The Court should reject the State’s attempted inversion.
+A voting-rights remedy does not become an emergency defect merely because a State now redescribes the protected voters as evidence of racial classification. The law fails if it treats the protected voter as the constitutional problem.
+IV. The stay factors weigh against emergency disruption of an existing voting-rights remedy.
+A stay is extraordinary relief. Alabama bears the burden of showing that immediate intervention is justified.
+That burden is not satisfied by pointing to Callais and asserting that Alabama’s existing remedial posture must now fall. The question is not whether Callais may affect the case. The question is whether the State has made the required emergency showing to alter the operative election posture now, before ordinary adjudication can determine what Callais means on this record.
+The answer is no.
+First, Alabama has not shown that emergency relief is necessary to preserve lawful order. The existing remedial posture is already operative. Voters, candidates, election officials, and courts are already situated around it. Granting the stay would not preserve the status quo in any meaningful voter-facing sense. It would replace the existing remedial baseline with the State’s preferred baseline immediately before election administration proceeds.
+Second, Alabama has not shown irreparable harm sufficient to justify that disruption. The State has an important interest in enforcing lawful districting plans. But that interest does not automatically outweigh the injury caused by displacing a court-recognized voting-rights remedy on an emergency timeline. If the State ultimately prevails, ordinary process can account for that result. But if the stay issues now and the existing remedy is displaced, voters whose equal electoral opportunity is protected by that remedy may lose representational continuity for the election cycle before the merits are properly resolved.
+Third, the balance of equities weighs against the stay. Alabama asks the Court to move quickly because election deadlines are approaching. But election timing cuts both ways. Nearness to an election is not only a reason for state urgency. It is also a reason for judicial restraint. Late changes to election rules can confuse voters, destabilize administration, unsettle reliance, and convert emergency procedure into practical merits control.
+Fourth, the public interest favors denial. The public has an interest in lawful districts, but it also has an interest in stable voting-rights remedies, orderly lower-court application of new precedent, and courts that do not use emergency procedure to unsettle voting systems without full record-specific adjudication.
+The public interest is not served by treating Callais as an emergency shortcut.
+It is served by allowing lower courts to apply Callais in the ordinary course while preserving the remedial posture already holding voters and election administration in place.
+V. Denial preserves ordinary review; granting the stay would give Alabama emergency merits relief.
+Denying the application would not deny Alabama the ability to invoke Callais.
+It would preserve the proper order of review.
+Alabama may argue in the lower courts that Callais changes the legal analysis. It may seek appropriate relief on the record. It may pursue appellate review. It may return to this Court through ordinary channels if necessary. None of that requires emergency displacement of the existing remedial posture now.
+Granting the application would be different.
+It would give Alabama the practical benefit of merits relief before the ordinary process has occurred. It would allow the State to use its 2023 plan in the 2026 cycle by treating Callais as if it had already resolved Alabama’s record, Alabama’s remedy, Alabama’s injunctions, and Alabama’s voter-facing remedial posture.
+That is too much for the emergency docket to carry.
+The emergency docket should not be used to decide, by immediate effect, what lower courts have not yet applied and what affected voters have not yet had a fair opportunity to contest in the new posture. Emergency procedure can preserve. It can prevent irreparable harm. It can maintain lawful order. But it should not be used to collapse an existing remedial process merely because an intervening decision gives a State a new argument.
+That is especially true in voting-rights cases.
+A voting-rights remedy is not only a command to officials. It is also a protection for voters whose claims have already entered the law. When a court recognizes a voting-rights injury and a remedial structure follows, the affected voters are not waiting outside the system for future recognition. They are already inside the remedial process.
+The Court should not allow Alabama to remove them from that process by emergency label.
+The proper course is denial. Preserve the existing remedial posture. Allow Callais to be applied through ordinary adjudication. Require Alabama to make its arguments on the record, in sequence, and without erasing the voters whose injury the current remedy exists to address.
+Conclusion
+For the foregoing reasons, the Court should deny Alabama’s emergency application for a stay.
+Alabama may invoke Louisiana v. Callais. It may argue that existing remedial orders require reconsideration. It may ask lower courts to apply new precedent to the Alabama record. But it should not receive emergency relief that treats Callais as self-executing authority to dissolve an existing voting-rights remedy before orderly review occurs.
+The existing remedial posture carries more than a map. It carries the legal recognition of voters whose equal electoral opportunity has already been brought before the courts and placed into remedial process.
+Those voters are not procedural residue. They are not merely evidence of race-conscious districting. They are the persons the remedy exists to protect.
+The voter is already inside the remedial process.
+Emergency relief should not pretend otherwise.
+
+
+
+
+
+
+Declaration of Generative AI and AI-Assisted Technologies
+
+
+During the preparation and revision of this manuscript, the author used generative AI tools to assist with drafting support, language refinement, structural editing, title development, and clarity. All substantive arguments, theoretical claims, scope decisions, and final editorial judgments are the author’s own. The author reviewed and approved the final manuscript and takes full responsibility for its content.
